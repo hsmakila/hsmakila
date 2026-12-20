@@ -24,7 +24,6 @@ Now an **AI Engineer, Senior Tech Lead at Rootcode**, architecting **agentic AI 
   <img alt="Rootcode Labs, Jul 2026 to present: AI Engineer, Senior Tech Lead. Synopsys, Nov 2017 to Jul 2026: Sr Staff Engineer, Test and Validation; built two GenAI tools used by 500+ engineers and led the Static RDC Verification team." src="assets/work-light.svg" width="100%">
 </picture>
 
-
 ## Skills
 
 **🤖 AI & GenAI**<br>
@@ -51,27 +50,11 @@ Now an **AI Engineer, Senior Tech Lead at Rootcode**, architecting **agentic AI 
 **🧰 Tools**<br>
 `Jira` `Perforce` `Unit Testing` `MATLAB` `Eagle CAD` `Proteus`
 
-
 ## Education
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/education-dark.svg">
   <img alt="MSc in Electronic and Automation Engineering, University of Moratuwa, 2025. BSc in Electrical and Electronic Engineering, University of Peradeniya, 2017." src="assets/education-light.svg" width="100%">
 </picture>
-
-## Publications
-
-- [**Modified Boundary Scan Cell for Faster Continuous Monitoring**](https://ieeexplore.ieee.org/document/11217119), MERCon, 2025
-- **Falling Detection Fuse**, IET PATW Sri Lanka Finals, 2017
-
-## Honors & Awards
-
-- 🏆 **Innovation Award, Best Project**, Synopsys: 10 times, in 2022 (Q1 to Q4), 2023 (Q1, Q2) and 2024 (Q1 to Q4)
-- 🥈 **Innovation Award, First Runners-up**, Synopsys, 2021 Q4
-- 🥈 **Codefest 2.0, First Runners-up**, Synopsys
-- 🎓 **W.P. Jayasekara Prize**, Best Student Project, EEE, University of Peradeniya
-- ⚡ **Electronic Design Competition 2016, First Runners-up**, IEEE Sri Lanka Section
-
-
 
 <p align="center"><sub>© Akila Hemal · <a href="https://hsmakila.github.io">hsmakila.github.io</a></sub></p>
