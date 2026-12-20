@@ -26,29 +26,10 @@ Now an **AI Engineer, Senior Tech Lead at Rootcode**, architecting **agentic AI 
 
 ## Skills
 
-**🤖 AI & GenAI**<br>
-`LLMs` `Agentic Systems` `RAG` `LangChain` `ReAct` `CoT` `Prompt Engineering` `ML` `Deep Learning`
-
-**🏗️ Architecture & Automation**<br>
-`Workflow Orchestration` `Multi-Agent Design` `Web-Based Automation Platforms` `API Integration` `Scalable Tooling`
-
-**💻 Software Engineering**<br>
-`Python` `Java` `C++` `C` `JavaScript` `.NET` `Dart` `Shell Scripting`
-
-**🔬 EDA & VLSI**<br>
-`SystemVerilog` `Verilog` `VHDL` `UPF` `SDC` `Low Power Verification` `RDC`
-
-**🗄️ Data & Storage**<br>
-`SQL` `MySQL` `NoSQL` `Vector Databases`
-
-**📱 Web & Apps**<br>
-`Web Apps` `Android` `Flutter` `Firebase` `HTML`
-
-**🔌 Embedded & Electronics**<br>
-`Arduino` `PIC` `Analog & Digital Circuit Design` `PCB Design`
-
-**🧰 Tools**<br>
-`Jira` `Perforce` `Unit Testing` `MATLAB` `Eagle CAD` `Proteus`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
+  <img alt="AI and GenAI: LLMs, Agentic AI, RAG, LangChain, Multi-Agent, Prompt Engineering. Software: Python, Java, C++, JavaScript, Dart. EDA and VLSI: SystemVerilog, UPF, SDC, Low Power, RDC. Apps and Cloud: Flutter, Android, Firebase, Web Apps." src="assets/skills-light.svg" width="100%">
+</picture>
 
 ## Education
 
