@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+<defs><radialGradient id="glow0"><stop offset="0" stop-color="#7c5cff" stop-opacity="0.14"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient><radialGradient id="glow1"><stop offset="0" stop-color="#00d4ff" stop-opacity="0.14"/><stop offset="1" stop-color="#00d4ff" stop-opacity="0"/></radialGradient><radialGradient id="glow2"><stop offset="0" stop-color="#ff6ec7" stop-opacity="0.14"/><stop offset="1" stop-color="#ff6ec7" stop-opacity="0"/></radialGradient><radialGradient id="glow3"><stop offset="0" stop-color="#7c5cff" stop-opacity="0.14"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#7c5cff"/><stop offset="0.5" stop-color="#00d4ff"/><stop offset="1" stop-color="#ff6ec7"/></linearGradient>
+</defs>
+<style>
+  .big { font: 800 46px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; letter-spacing:-1px; }
+  .lbl { font: 500 17px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; fill:#55556a; }
+  .in { animation: up .7s ease-out backwards; }
+  @keyframes up { from { opacity:0; transform: translateY(10px); } to { opacity:1; transform:none; } }
+</style>
+<g class="in" style="animation-delay:0.00s">
+  <clipPath id="c0"><rect x="0" y="0" width="282" height="150" rx="20"/></clipPath>
+  <g clip-path="url(#c0)">
+    <rect x="0" y="0" width="282" height="150" fill="#fbfbff"/>
+    <circle cx="252" cy="10" r="120" fill="url(#glow0)"/>
+  </g>
+  <rect x="0.5" y=".5" width="281" height="149" rx="20" fill="none" stroke="#7c5cff" stroke-opacity="0.25"/>
+  <text x="28" y="70" class="big" fill="url(#ink)">8+</text>
+  <text x="28" y="102" class="lbl">years in electronics,</text>
+  <text x="28" y="125" class="lbl">software &amp; VLSI</text>
+</g><g class="in" style="animation-delay:0.12s">
+  <clipPath id="c1"><rect x="306" y="0" width="282" height="150" rx="20"/></clipPath>
+  <g clip-path="url(#c1)">
+    <rect x="306" y="0" width="282" height="150" fill="#fbfbff"/>
+    <circle cx="558" cy="10" r="120" fill="url(#glow1)"/>
+  </g>
+  <rect x="306.5" y=".5" width="281" height="149" rx="20" fill="none" stroke="#7c5cff" stroke-opacity="0.25"/>
+  <text x="334" y="70" class="big" fill="url(#ink)">500+</text>
+  <text x="334" y="102" class="lbl">users of the GenAI tools</text>
+  <text x="334" y="125" class="lbl">I built at Synopsys</text>
+</g><g class="in" style="animation-delay:0.24s">
+  <clipPath id="c2"><rect x="612" y="0" width="282" height="150" rx="20"/></clipPath>
+  <g clip-path="url(#c2)">
+    <rect x="612" y="0" width="282" height="150" fill="#fbfbff"/>
+    <circle cx="864" cy="10" r="120" fill="url(#glow2)"/>
+  </g>
+  <rect x="612.5" y=".5" width="281" height="149" rx="20" fill="none" stroke="#7c5cff" stroke-opacity="0.25"/>
+  <text x="640" y="70" class="big" fill="url(#ink)">10&#215;</text>
+  <text x="640" y="102" class="lbl">Innovation Award,</text>
+  <text x="640" y="125" class="lbl">Best Project</text>
+</g><g class="in" style="animation-delay:0.36s">
+  <clipPath id="c3"><rect x="918" y="0" width="282" height="150" rx="20"/></clipPath>
+  <g clip-path="url(#c3)">
+    <rect x="918" y="0" width="282" height="150" fill="#fbfbff"/>
+    <circle cx="1170" cy="10" r="120" fill="url(#glow3)"/>
+  </g>
+  <rect x="918.5" y=".5" width="281" height="149" rx="20" fill="none" stroke="#7c5cff" stroke-opacity="0.25"/>
+  <text x="946" y="70" class="big" fill="url(#ink)">IEEE</text>
+  <text x="946" y="102" class="lbl">MERCon 2025</text>
+  <text x="946" y="125" class="lbl">publication</text>
+</g>
+</svg>
