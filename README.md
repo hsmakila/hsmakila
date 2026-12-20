@@ -20,8 +20,8 @@ Now an **AI Engineer, Senior Tech Lead at Rootcode**, architecting **agentic AI 
 ## Experience
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
-  <img alt="Rootcode Labs, Jul 2026 to present: AI Engineer, Senior Tech Lead. Synopsys, Nov 2017 to Jul 2026: Application Engineer I, II and Sr I, Staff Engineer, then Sr Staff Engineer; built GenAI tools used by 500+ users and led RDC Verification." src="assets/experience-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg">
+  <img alt="Rootcode Labs, Jul 2026 to present: AI Engineer, Senior Tech Lead. Synopsys, Nov 2017 to Jul 2026: Sr Staff Engineer, Test and Validation; built two GenAI tools used by 500+ engineers and led the Static RDC Verification team." src="assets/work-light.svg" width="100%">
 </picture>
 
 
