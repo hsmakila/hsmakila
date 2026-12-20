@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef2ff"/></linearGradient>
+  <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6d28d9"/><stop offset="0.5" stop-color="#0891b2"/><stop offset="1" stop-color="#6d28d9"/>
+    <animate attributeName="x1" values="0;-1;0" dur="8s" repeatCount="indefinite"/><animate attributeName="x2" values="1;2;1" dur="8s" repeatCount="indefinite"/></linearGradient>
+  <radialGradient id="glow" cx="0.78" cy="0.5" r="0.5"><stop offset="0" stop-color="#0891b2" stop-opacity="0.18"/><stop offset="1" stop-color="#0891b2" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#dbe2f3" stroke-width="1"/></pattern>
+  <linearGradient id="fade" x1="0" x2="1"><stop offset="0.25" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>
+  <mask id="m"><rect width="1200" height="300" fill="url(#fade)"/></mask>
+</defs>
+<style>
+  .trace { fill:none; stroke:#d0d7de; stroke-width:2; }
+  .pulse { fill:none; stroke:#0891b2; stroke-width:2.5; stroke-linecap:round; stroke-dasharray:40 900; stroke-dashoffset:940;
+           animation: run 4s linear infinite; }
+  .pad { fill:#ffffff; stroke:#6d28d9; stroke-width:2; }
+  @keyframes run { to { stroke-dashoffset:0; } }
+  .hello { font: 600 22px 'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace; fill:#16a34a; }
+  .name { font: 800 72px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; letter-spacing:-1.5px; }
+  .role { font: 500 24px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill:#57606a; }
+  .tag { font: 600 15px 'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace; fill:#0d1117; }
+  .cursor { animation: blink 1s steps(1) infinite; fill:#16a34a; }
+  @keyframes blink { 50% { opacity:0; } }
+  .in { animation: up .8s ease-out backwards; }
+  @keyframes up { from { opacity:0; transform: translateY(12px); } to { opacity:1; transform:none; } }
+</style>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="18" fill="url(#grid)" mask="url(#m)" opacity="0.7"/>
+<rect width="1200" height="300" rx="18" fill="url(#glow)"/>
+<g mask="url(#m)"><path d="M1200 34 H1099 L1081 52 H1002 H936 L918 34" class="trace"/><path d="M1200 34 H1099 L1081 52 H1002 H936 L918 34" class="pulse" style="animation-delay:3.29s"/><circle cx="918" cy="34" r="3.5" class="pad"/><path d="M1200 51 H1128 H994 L976 33 H852 L834 51" class="trace"/><path d="M1200 51 H1128 H994 L976 33 H852 L834 51" class="pulse" style="animation-delay:0.86s"/><circle cx="834" cy="51" r="3.5" class="pad"/><path d="M1200 68 H1129 H1016 L998 50 H908 L890 32" class="trace"/><path d="M1200 68 H1129 H1016 L998 50 H908 L890 32" class="pulse" style="animation-delay:2.20s"/><circle cx="890" cy="32" r="3.5" class="pad"/><path d="M1200 85 H1133 L1115 103 H1040 L1022 85 H882 L864 103" class="trace"/><path d="M1200 85 H1133 L1115 103 H1040 L1022 85 H882 L864 103" class="pulse" style="animation-delay:2.33s"/><circle cx="864" cy="103" r="3.5" class="pad"/><path d="M1200 102 H1133 L1115 120 H981 H915 L897 102" class="trace"/><path d="M1200 102 H1133 L1115 120 H981 H915 L897 102" class="pulse" style="animation-delay:0.19s"/><circle cx="897" cy="102" r="3.5" class="pad"/><path d="M1200 119 H1123 H1010 L992 101 H863 L845 83" class="trace"/><path d="M1200 119 H1123 H1010 L992 101 H863 L845 83" class="pulse" style="animation-delay:2.28s"/><circle cx="845" cy="83" r="3.5" class="pad"/><path d="M1200 136 H1069 L1051 154 H968 L950 136 H816 L798 154" class="trace"/><path d="M1200 136 H1069 L1051 154 H968 L950 136 H816 L798 154" class="pulse" style="animation-delay:2.56s"/><circle cx="798" cy="154" r="3.5" class="pad"/><path d="M1200 153 H1093 L1075 135 H945 L927 153 H859 L841 171" class="trace"/><path d="M1200 153 H1093 L1075 135 H945 L927 153 H859 L841 171" class="pulse" style="animation-delay:0.24s"/><circle cx="841" cy="171" r="3.5" class="pad"/><path d="M1200 170 H1114 H986 H886" class="trace"/><path d="M1200 170 H1114 H986 H886" class="pulse" style="animation-delay:2.34s"/><circle cx="886" cy="170" r="3.5" class="pad"/><path d="M1200 187 H1082 H984 L966 169 H883 L865 187" class="trace"/><path d="M1200 187 H1082 H984 L966 169 H883 L865 187" class="pulse" style="animation-delay:3.12s"/><circle cx="865" cy="187" r="3.5" class="pad"/><path d="M1200 204 H1130 L1112 222 H1014 L996 240 H873" class="trace"/><path d="M1200 204 H1130 L1112 222 H1014 L996 240 H873" class="pulse" style="animation-delay:2.92s"/><circle cx="873" cy="240" r="3.5" class="pad"/><path d="M1200 221 H1104 L1086 239 H1017 L999 221 H874" class="trace"/><path d="M1200 221 H1104 L1086 239 H1017 L999 221 H874" class="pulse" style="animation-delay:0.66s"/><circle cx="874" cy="221" r="3.5" class="pad"/><path d="M1200 238 H1097 L1079 220 H957 H892 L874 238" class="trace"/><path d="M1200 238 H1097 L1079 220 H957 H892 L874 238" class="pulse" style="animation-delay:0.31s"/><circle cx="874" cy="238" r="3.5" class="pad"/><path d="M1200 255 H1069 L1051 237 H918 H815 L797 255" class="trace"/><path d="M1200 255 H1069 L1051 237 H918 H815 L797 255" class="pulse" style="animation-delay:1.40s"/><circle cx="797" cy="255" r="3.5" class="pad"/></g>
+<g transform="translate(64 0)">
+  <text x="0" y="86" class="hello in">&gt; hello_world<tspan class="cursor">_</tspan></text>
+  <text x="0" y="166" class="name in" fill="url(#ink)" style="animation-delay:.15s">Akila Hemal</text>
+  <text x="0" y="208" class="role in" style="animation-delay:.3s">AI Engineer &#183; Senior Tech Lead @ Rootcode</text>
+  <g class="in" style="animation-delay:.45s"><rect x="0" y="232" width="163" height="32" rx="16" fill="#6d28d9" fill-opacity="0.15" stroke="#6d28d9" stroke-opacity="0.5"/><text x="81.5" y="253" text-anchor="middle" class="tag">GenAI &#183; Agents</text><rect x="175" y="232" width="163" height="32" rx="16" fill="#0891b2" fill-opacity="0.15" stroke="#0891b2" stroke-opacity="0.5"/><text x="256.5" y="253" text-anchor="middle" class="tag">EDA Automation</text><rect x="350" y="232" width="118" height="32" rx="16" fill="#16a34a" fill-opacity="0.15" stroke="#16a34a" stroke-opacity="0.5"/><text x="409.0" y="253" text-anchor="middle" class="tag">Sri Lanka</text></g>
+</g>
+</svg>

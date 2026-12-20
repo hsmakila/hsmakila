@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140">
+<style>
+  .big { font: 800 44px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; letter-spacing:-1px; }
+  .lbl { font: 500 17px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill:#57606a; }
+  .in { animation: up .7s ease-out backwards; }
+  @keyframes up { from { opacity:0; transform: translateY(10px); } to { opacity:1; transform:none; } }
+</style>
+<g class="in" style="animation-delay:0.00s">
+  <rect x="1" y="1" width="280" height="138" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="1" y="1" width="280" height="4" rx="2" fill="#6d28d9"/>
+  <text x="28" y="66" class="big" fill="#6d28d9">8+</text>
+  <text x="28" y="96" class="lbl">years in EDA &amp;</text>
+  <text x="28" y="118" class="lbl">chip verification</text>
+</g><g class="in" style="animation-delay:0.12s">
+  <rect x="307" y="1" width="280" height="138" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="307" y="1" width="280" height="4" rx="2" fill="#0891b2"/>
+  <text x="334" y="66" class="big" fill="#0891b2">500+</text>
+  <text x="334" y="96" class="lbl">engineers use my</text>
+  <text x="334" y="118" class="lbl">GenAI tools</text>
+</g><g class="in" style="animation-delay:0.24s">
+  <rect x="613" y="1" width="280" height="138" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="613" y="1" width="280" height="4" rx="2" fill="#16a34a"/>
+  <text x="640" y="66" class="big" fill="#16a34a">10&#215;</text>
+  <text x="640" y="96" class="lbl">Innovation Award</text>
+  <text x="640" y="118" class="lbl">Best Project, Synopsys</text>
+</g><g class="in" style="animation-delay:0.36s">
+  <rect x="919" y="1" width="280" height="138" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="919" y="1" width="280" height="4" rx="2" fill="#6d28d9"/>
+  <text x="946" y="66" class="big" fill="#6d28d9">IEEE</text>
+  <text x="946" y="96" class="lbl">MERCon 2025</text>
+  <text x="946" y="118" class="lbl">publication</text>
+</g>
+</svg>
