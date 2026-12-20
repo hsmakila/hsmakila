@@ -52,7 +52,7 @@
   <text x="648" y="92" class="when">Nov 2017 – Jul 2026</text>
   <text x="648" y="150" class="role" fill="url(#ink)">Sr Staff Engineer,</text>
   <text x="648" y="184" class="role" fill="url(#ink)">Test &amp; Validation</text>
-  <text x="648" y="222" class="desc">Built two GenAI tools used by 500+ engineers</text>
+  <text x="648" y="222" class="desc">Built two GenAI tools for verification engineers</text>
   <text x="648" y="246" class="desc">and led the Static RDC Verification team.</text>
   <rect x="648" y="266" width="114" height="30" rx="15" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/><text x="705.0" y="286" text-anchor="middle" class="chip">GenAI Tools</text><rect x="770" y="266" width="136" height="30" rx="15" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/><text x="838.0" y="286" text-anchor="middle" class="chip">EDA Automation</text><rect x="914" y="266" width="152" height="30" rx="15" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/><text x="990.0" y="286" text-anchor="middle" class="chip">RDC Verification</text>
 </g>

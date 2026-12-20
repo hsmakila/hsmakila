@@ -13,14 +13,14 @@
 
 ## 👋 Hey, I'm Akila
 
-I spent almost nine years at Synopsys, deep in chip-design tooling: Low Power, UPF, RDC and static verification, and automating anything that made engineers wait. Then I started pointing LLMs at those problems, and two of the GenAI tools I built ended up in the daily workflow of **500+ engineers**.
+I've been building things for **9+ years**. Most of that was at Synopsys, deep in chip-design tooling: Low Power, UPF, RDC and static verification, and automating anything that made engineers wait. Then I started pointing LLMs at those problems and built two GenAI tools for verification engineers.
 
 These days I'm at **Rootcode**, building agentic AI full time: agents, RAG pipelines, and the unglamorous plumbing that makes them hold up in production.
 
-Outside work, I build small apps that scratch my own itches: Android and Flutter apps, a browser extension, the odd Arduino gadget.
+Outside work, I tinker with embedded projects and build small apps that scratch my own itches: Arduino and microcontroller gadgets, Android and Flutter apps, a browser extension.
 
 - 🔭 **Working on:** agentic AI systems at Rootcode
-- 🧠 **Into:** multi-agent design, RAG, LLM tooling
+- 🧠 **Into:** multi-agent design, RAG, LLM tooling, embedded projects
 - 💬 **Ask me about:** EDA and chip verification, or turning LLMs into tools people actually use
 - 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/hsmakila) or [hsmakila@gmail.com](mailto:hsmakila@gmail.com)
 
@@ -28,14 +28,14 @@ Outside work, I build small apps that scratch my own itches: Android and Flutter
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg">
-  <img alt="Rootcode Labs, Jul 2026 to present: AI Engineer, Senior Tech Lead. Synopsys, Nov 2017 to Jul 2026: Sr Staff Engineer, Test and Validation; built two GenAI tools used by 500+ engineers and led the Static RDC Verification team." src="assets/work-light.svg" width="100%">
+  <img alt="Rootcode Labs, Jul 2026 to present: AI Engineer, Senior Tech Lead. Synopsys, Nov 2017 to Jul 2026: Sr Staff Engineer, Test and Validation; built two GenAI tools for verification engineers and led the Static RDC Verification team." src="assets/work-light.svg" width="100%">
 </picture>
 
 ## Skills
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
-  <img alt="AI and GenAI: LLMs, Agentic AI, RAG, LangChain, Multi-Agent, Prompt Engineering. Software: Python, Java, C++, JavaScript, Dart. EDA and VLSI: SystemVerilog, UPF, SDC, Low Power, RDC. Apps and Cloud: Flutter, Android, Firebase, Web Apps." src="assets/skills-light.svg" width="100%">
+  <img alt="AI and GenAI: LLMs, Agentic AI, RAG, LangChain, Multi-Agent, Prompt Engineering. Software: Python, Java, C++, JavaScript, Dart. EDA and VLSI: SystemVerilog, UPF, SDC, Low Power, RDC. Apps and Embedded: Flutter, Android, Firebase, Arduino, PIC, PCB Design." src="assets/skills-light.svg" width="100%">
 </picture>
 
 ## Education
