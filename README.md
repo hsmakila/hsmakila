@@ -54,11 +54,10 @@ Now an **AI Engineer, Senior Tech Lead at Rootcode**, architecting **agentic AI 
 
 ## Education
 
-**MSc in Electronic and Automation Engineering**, University of Moratuwa &nbsp;<sub>2025</sub><br>
-GPA: 4.03. Research: Modified Boundary Scan Cell for Faster Continuous Monitoring.
-
-**BSc in Electrical and Electronic Engineering**, University of Peradeniya &nbsp;<sub>2017</sub><br>
-Second Class Upper Division (GPA: 3.3).
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/education-dark.svg">
+  <img alt="MSc in Electronic and Automation Engineering, University of Moratuwa, 2025. BSc in Electrical and Electronic Engineering, University of Peradeniya, 2017." src="assets/education-light.svg" width="100%">
+</picture>
 
 ## Publications
 
