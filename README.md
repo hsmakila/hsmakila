@@ -19,38 +19,15 @@ Now an **AI Engineer, Senior Tech Lead at Rootcode**, architecting **agentic AI 
 
 ## Experience
 
-### Rootcode Labs &nbsp;·&nbsp; <sub>Jul 2026 – Present</sub>
+| Role | Company | When |
+|---|---|---|
+| **AI Engineer, Senior Tech Lead** | Rootcode Labs | Jul 2026 – Present |
+| **Sr Staff Engineer**, Test & Validation | Synopsys | Feb 2025 – Jul 2026 |
+| **Staff Engineer**, Test & Validation | Synopsys | Apr 2024 – Feb 2025 |
+| **Application Engineer** (I, II, Sr I), Test & Validation | Synopsys | Nov 2017 – Apr 2024 |
+| **Trainee R&D Engineer** | VeroxLabs | Oct – Dec 2016 |
 
-**AI Engineer, Senior Tech Lead** &nbsp;<sub>Jul 2026 – Present</sub>
-
-### Synopsys Inc &nbsp;·&nbsp; <sub>Nov 2017 – Jul 2026 · 8 yrs 9 mos</sub>
-
-**Sr Staff Engineer, Test & Validation Engineering** &nbsp;<sub>Feb 2025 – Jul 2026</sub>
-- Built two internal GenAI tools for verification engineers, deeply integrating EDA-specific domain knowledge, now used by 500+ users globally.
-- Led the Static RDC Verification team while driving verification-focused AI initiatives across the Synopsys Sri Lanka site.
-- Mentored engineers and supported the adoption of AI initiatives across the verification organization.
-
-**Staff Engineer, Test & Validation Engineering** &nbsp;<sub>Apr 2024 – Feb 2025</sub>
-- Spearheaded AI-driven automation for EDA workflows and led the RDC verification team.
-- Mentored engineers, strengthened Verilog, SystemVerilog, SDC and UPF methodologies, and collaborated with R&D on technology adoption.
-
-**Application Engineer Sr I, Test & Validation Engineering** &nbsp;<sub>Jun 2022 – Apr 2024</sub>
-- Started leading the RDC verification team and drove key validation efforts.
-- Provided Low Power expertise to LP teams and implemented automation to streamline processes across both teams.
-
-**Application Engineer II, Test & Validation Engineering** &nbsp;<sub>Jan 2020 – Jun 2022</sub>
-- Delivered Low Power verification and validation automation.
-- Provided technical support to customers and field engineers while improving automation and workflows.
-
-**Application Engineer I, Test & Validation Engineering** &nbsp;<sub>Nov 2017 – Dec 2019</sub>
-- Focused on the Low Power team, specializing in UPF and static verification.
-- Delivered automation improvements to streamline validation workflows.
-
-### VeroxLabs (Pvt) Ltd &nbsp;·&nbsp; <sub>Oct – Dec 2016 · 3 mos</sub>
-
-**Trainee R&D Engineer** &nbsp;<sub>Oct – Dec 2016</sub>
-- Developed and implemented an LED light source for workstations.
-- Implemented a digital thermometer model for mobile customer feedback.
+At Synopsys I built two GenAI tools for verification engineers, now used by 500+ users globally, and led the Static RDC Verification team.
 
 ## Skills
 
