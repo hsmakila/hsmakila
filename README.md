@@ -1,7 +1,7 @@
 <a href="https://hsmakila.github.io">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img alt="Akila Hemal: AI Engineer and Senior Tech Lead. AI engineering and EDA verification specialist, now building AI systems at Rootcode." src="assets/header-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img alt="Akila Hemal: AI Engineer and Senior Tech Lead. AI engineering and EDA verification specialist, now building AI systems at Rootcode." src="assets/banner-light.svg" width="100%">
   </picture>
 </a>
 
@@ -73,19 +73,6 @@ Second Class Upper Division (GPA: 3.3).
 - 🎓 **W.P. Jayasekara Prize**, Best Student Project, EEE, University of Peradeniya
 - ⚡ **Electronic Design Competition 2016, First Runners-up**, IEEE Sri Lanka Section
 
-
-## Certifications
-
-- [Agentic AI with LangChain and LangGraph](https://coursera.org/share/1c87a78ca14b4a09854bc40fdc68ddfb), IBM (Coursera), 2025
-- [Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI](https://coursera.org/share/671aa004d6edaa7c627bf627231e5daa), IBM (Coursera), 2025
-- [Mastering AI Agents for Databases](https://coursera.org/share/8636dbee099b3fe798d2ca12af5e76ad), Packt (Coursera), 2025
-- [HTML, CSS, and Javascript for Web Developers](https://coursera.org/share/32e37cef56e8af1eb0e4cb471670cf21), Johns Hopkins University (Coursera), 2025
-- [Neural Networks and Deep Learning](https://www.coursera.org/account/accomplishments/certificate/M5GJ72Q23NKQ), DeepLearning.AI (Coursera), 2023
-- [Python and Pandas for Data Engineering](https://www.coursera.org/account/accomplishments/certificate/8L9WY3WUDFKZ), Duke University (Coursera), 2023
-- [Java Programming: Solving Problems with Software](https://www.coursera.org/account/accomplishments/certificate/YTSYLP6PDQWH), Duke University (Coursera), 2021
-- [Object-Oriented Data Structures in C++](https://www.coursera.org/account/accomplishments/certificate/TZ3C6SJYXXE9), University of Illinois (Coursera), 2021
-- [Ordered Data Structures](https://www.coursera.org/account/accomplishments/certificate/JJN828UB2UAT), University of Illinois (Coursera), 2021
-- [Machine Learning Foundations: A Case Study Approach](https://www.coursera.org/account/accomplishments/certificate/2RZPD72H8SXZ), University of Washington (Coursera), 2019
 
 
 <p align="center"><sub>© Akila Hemal · <a href="https://hsmakila.github.io">hsmakila.github.io</a></sub></p>
