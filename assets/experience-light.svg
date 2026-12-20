@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs><radialGradient id="glow0"><stop offset="0" stop-color="#ff6ec7" stop-opacity="0.16"/><stop offset="1" stop-color="#ff6ec7" stop-opacity="0"/></radialGradient><linearGradient id="bar0" x1="0" x2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#ff6ec7"/></linearGradient><radialGradient id="glow1"><stop offset="0" stop-color="#00d4ff" stop-opacity="0.16"/><stop offset="1" stop-color="#00d4ff" stop-opacity="0"/></radialGradient><linearGradient id="bar1" x1="0" x2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#00d4ff"/></linearGradient>
+  <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="36" y1="0" x2="380" y2="0"><stop offset="0" stop-color="#7c5cff"/><stop offset="0.55" stop-color="#00d4ff"/><stop offset="1" stop-color="#ff6ec7"/></linearGradient>
+</defs>
+<style>
+  .co { font: 800 30px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; letter-spacing: -.5px; fill: #0b0b14; }
+  .when { font: 500 15px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; fill: #55556a; }
+  .tenure { font: 700 15px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; fill: #0891b2; }
+  .now { font: 800 13px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; letter-spacing: 1.5px; fill: #ff6ec7; }
+  .role { font: 800 30px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; letter-spacing: -.5px; }
+  .desc { font: 400 16px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; fill: #55556a; }
+  .step1 { font: 700 17px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; fill: #0b0b14; }
+  .step { font: 500 16px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; fill: #55556a; }
+  .yr { font: 500 14px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; fill: #55556a; }
+  .chip { font: 600 13px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; fill: #0b0b14; }
+  .blink { animation: blink 1.6s ease-in-out infinite; }
+  @keyframes blink { 50% { opacity: .2; } }
+  .in { animation: up .7s ease-out backwards; }
+  @keyframes up { from { opacity:0; transform: translateY(10px); } to { opacity:1; transform:none; } }
+</style>
+<g class="in" style="animation-delay:0.00s">
+  <clipPath id="c0"><rect x="0" y="0" width="588" height="320" rx="24"/></clipPath>
+  <g clip-path="url(#c0)">
+    <rect x="0" y="0" width="588" height="320" fill="#fbfbff"/>
+    <circle cx="548" cy="20" r="230" fill="url(#glow0)"/>
+    <rect x="0" y="0" width="588" height="4" fill="url(#bar0)"/>
+  </g>
+  <rect x="0.5" y=".5" width="587" height="319" rx="24" fill="none" stroke="#7c5cff" stroke-opacity="0.25"/>
+  
+  <text x="36" y="62" class="co">Rootcode Labs</text>
+  <rect x="476" y="38" width="76" height="30" rx="15" fill="#ff6ec7" fill-opacity="0.15" stroke="#ff6ec7" stroke-opacity="0.6"/>
+  <circle cx="494" cy="53" r="4" fill="#ff6ec7" class="blink"/>
+  <text x="522" y="58" text-anchor="middle" class="now">NOW</text>
+  <text x="36" y="92" class="when">Jul 2026 – Present</text>
+  <text x="36" y="150" class="role" fill="url(#ink)">AI Engineer,</text>
+  <text x="36" y="184" class="role" fill="url(#ink)">Senior Tech Lead</text>
+  <text x="36" y="222" class="desc">Architecting agentic AI systems, AI-powered</text>
+  <text x="36" y="246" class="desc">products and scalable automation workflows.</text>
+  <rect x="36" y="266" width="106" height="30" rx="15" fill="#7c5cff" fill-opacity="0.08" stroke="#7c5cff" stroke-opacity="0.25"/><text x="89.0" y="286" text-anchor="middle" class="chip">Agentic AI</text><rect x="150" y="266" width="114" height="30" rx="15" fill="#7c5cff" fill-opacity="0.08" stroke="#7c5cff" stroke-opacity="0.25"/><text x="207.0" y="286" text-anchor="middle" class="chip">AI Products</text><rect x="272" y="266" width="106" height="30" rx="15" fill="#7c5cff" fill-opacity="0.08" stroke="#7c5cff" stroke-opacity="0.25"/><text x="325.0" y="286" text-anchor="middle" class="chip">Automation</text>
+</g>
+<g class="in" style="animation-delay:0.15s">
+  <clipPath id="c1"><rect x="612" y="0" width="588" height="320" rx="24"/></clipPath>
+  <g clip-path="url(#c1)">
+    <rect x="612" y="0" width="588" height="320" fill="#fbfbff"/>
+    <circle cx="1160" cy="20" r="230" fill="url(#glow1)"/>
+    <rect x="612" y="0" width="588" height="4" fill="url(#bar1)"/>
+  </g>
+  <rect x="612.5" y=".5" width="587" height="319" rx="24" fill="none" stroke="#7c5cff" stroke-opacity="0.25"/>
+  
+  <text x="648" y="62" class="co">Synopsys</text>
+  <text x="1164" y="58" text-anchor="end" class="tenure">8 yrs 9 mos</text>
+  <text x="648" y="92" class="when">Nov 2017 – Jul 2026 · Test &amp; Validation Engineering</text>
+  <line x1="658" y1="123" x2="658" y2="243" stroke="#00d4ff" stroke-opacity="0.4" stroke-width="2"/>
+  <circle cx="658" cy="123" r="6" fill="#00d4ff" stroke="#00d4ff" stroke-width="2.5"/>
+  <text x="678" y="128" class="step1">Sr Staff Engineer</text>
+  <text x="1164" y="128" text-anchor="end" class="yr">2025 – 2026</text><circle cx="658" cy="153" r="4.5" fill="#fbfbff" stroke="#00d4ff" stroke-width="2.5"/>
+  <text x="678" y="158" class="step">Staff Engineer</text>
+  <text x="1164" y="158" text-anchor="end" class="yr">2024 – 2025</text><circle cx="658" cy="183" r="4.5" fill="#fbfbff" stroke="#00d4ff" stroke-width="2.5"/>
+  <text x="678" y="188" class="step">Application Engineer Sr I</text>
+  <text x="1164" y="188" text-anchor="end" class="yr">2022 – 2024</text><circle cx="658" cy="213" r="4.5" fill="#fbfbff" stroke="#00d4ff" stroke-width="2.5"/>
+  <text x="678" y="218" class="step">Application Engineer II</text>
+  <text x="1164" y="218" text-anchor="end" class="yr">2020 – 2022</text><circle cx="658" cy="243" r="4.5" fill="#fbfbff" stroke="#00d4ff" stroke-width="2.5"/>
+  <text x="678" y="248" class="step">Application Engineer I</text>
+  <text x="1164" y="248" text-anchor="end" class="yr">2017 – 2019</text>
+  <rect x="648" y="266" width="212" height="30" rx="15" fill="#7c5cff" fill-opacity="0.08" stroke="#7c5cff" stroke-opacity="0.25"/><text x="754.0" y="286" text-anchor="middle" class="chip">GenAI tools · 500+ users</text><rect x="868" y="266" width="182" height="30" rx="15" fill="#7c5cff" fill-opacity="0.08" stroke="#7c5cff" stroke-opacity="0.25"/><text x="959.0" y="286" text-anchor="middle" class="chip">Led RDC Verification</text>
+</g>
+</svg>

@@ -19,28 +19,38 @@ Now an **AI Engineer, Senior Tech Lead at Rootcode**, architecting **agentic AI 
 
 ## Experience
 
-| Role | Company | When |
-|---|---|---|
-| **AI Engineer, Senior Tech Lead** | Rootcode Labs | Jul 2026 – Present |
-| **Sr Staff Engineer**, Test & Validation | Synopsys | Feb 2025 – Jul 2026 |
-| **Staff Engineer**, Test & Validation | Synopsys | Apr 2024 – Feb 2025 |
-| **Application Engineer** (I, II, Sr I), Test & Validation | Synopsys | Nov 2017 – Apr 2024 |
-| **Trainee R&D Engineer** | VeroxLabs | Oct – Dec 2016 |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
+  <img alt="Rootcode Labs, Jul 2026 to present: AI Engineer, Senior Tech Lead. Synopsys, Nov 2017 to Jul 2026: Application Engineer I, II and Sr I, Staff Engineer, then Sr Staff Engineer; built GenAI tools used by 500+ users and led RDC Verification." src="assets/experience-light.svg" width="100%">
+</picture>
 
-At Synopsys I built two GenAI tools for verification engineers, now used by 500+ users globally, and led the Static RDC Verification team.
 
 ## Skills
 
-| | |
-|---|---|
-| **Software Engineering** | Python, Java, C++, C, JavaScript, .NET, Dart, Shell Scripting |
-| **AI & GenAI Systems** | LLMs, Agentic Systems, RAG, LangChain, ReAct, CoT, Prompt Engineering, ML, Deep Learning |
-| **System Architecture & Automation** | Workflow Orchestration, Multi-Agent Design, Web-Based Automation Platforms, API Integration, Scalable Tooling |
-| **EDA & VLSI** | SystemVerilog, Verilog, VHDL, UPF, SDC, Low Power Verification, RDC |
-| **Data & Storage** | SQL, MySQL, NoSQL, Vector Databases |
-| **Web & Application Development** | Web Apps, Android, Flutter, Firebase, HTML |
-| **Embedded & Electronics** | Arduino, PIC, Analog & Digital Circuit Design, PCB Design |
-| **Tools & Platforms** | Jira, Perforce, Unit Testing, MATLAB, Eagle CAD, Proteus |
+**🤖 AI & GenAI**<br>
+`LLMs` `Agentic Systems` `RAG` `LangChain` `ReAct` `CoT` `Prompt Engineering` `ML` `Deep Learning`
+
+**🏗️ Architecture & Automation**<br>
+`Workflow Orchestration` `Multi-Agent Design` `Web-Based Automation Platforms` `API Integration` `Scalable Tooling`
+
+**💻 Software Engineering**<br>
+`Python` `Java` `C++` `C` `JavaScript` `.NET` `Dart` `Shell Scripting`
+
+**🔬 EDA & VLSI**<br>
+`SystemVerilog` `Verilog` `VHDL` `UPF` `SDC` `Low Power Verification` `RDC`
+
+**🗄️ Data & Storage**<br>
+`SQL` `MySQL` `NoSQL` `Vector Databases`
+
+**📱 Web & Apps**<br>
+`Web Apps` `Android` `Flutter` `Firebase` `HTML`
+
+**🔌 Embedded & Electronics**<br>
+`Arduino` `PIC` `Analog & Digital Circuit Design` `PCB Design`
+
+**🧰 Tools**<br>
+`Jira` `Perforce` `Unit Testing` `MATLAB` `Eagle CAD` `Proteus`
+
 
 ## Education
 
@@ -57,29 +67,25 @@ Second Class Upper Division (GPA: 3.3).
 
 ## Honors & Awards
 
-| Award | From | When |
-|---|---|---|
-| 🏆 Innovation Award, Best Project | Synopsys | 2024 Q1, Q2, Q3 & Q4 |
-| 🏆 Innovation Award, Best Project | Synopsys | 2023 Q1 & Q2 |
-| 🏆 Innovation Award, Best Project | Synopsys | 2022 Q1, Q2, Q3 & Q4 |
-| 🥈 Innovation Award, First Runners-up | Synopsys | 2021 Q4 |
-| 🥈 Codefest 2.0, First Runners-up | Synopsys | |
-| 🎓 W.P. Jayasekara Prize, Best Student Project | EEE, University of Peradeniya | |
-| 🥈 Electronic Design Competition 2016, First Runners-up | IEEE Sri Lanka Section | 2016 |
+- 🏆 **Innovation Award, Best Project**, Synopsys: 10 times, in 2022 (Q1 to Q4), 2023 (Q1, Q2) and 2024 (Q1 to Q4)
+- 🥈 **Innovation Award, First Runners-up**, Synopsys, 2021 Q4
+- 🥈 **Codefest 2.0, First Runners-up**, Synopsys
+- 🎓 **W.P. Jayasekara Prize**, Best Student Project, EEE, University of Peradeniya
+- ⚡ **Electronic Design Competition 2016, First Runners-up**, IEEE Sri Lanka Section
+
 
 ## Certifications
 
-| Certification | Issuer | Year |
-|---|---|---|
-| [Agentic AI with LangChain and LangGraph](https://coursera.org/share/1c87a78ca14b4a09854bc40fdc68ddfb) | IBM (Coursera) | 2025 |
-| [Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI](https://coursera.org/share/671aa004d6edaa7c627bf627231e5daa) | IBM (Coursera) | 2025 |
-| [Mastering AI Agents for Databases](https://coursera.org/share/8636dbee099b3fe798d2ca12af5e76ad) | Packt (Coursera) | 2025 |
-| [HTML, CSS, and Javascript for Web Developers](https://coursera.org/share/32e37cef56e8af1eb0e4cb471670cf21) | Johns Hopkins University (Coursera) | 2025 |
-| [Neural Networks and Deep Learning](https://www.coursera.org/account/accomplishments/certificate/M5GJ72Q23NKQ) | DeepLearning.AI (Coursera) | 2023 |
-| [Python and Pandas for Data Engineering](https://www.coursera.org/account/accomplishments/certificate/8L9WY3WUDFKZ) | Duke University (Coursera) | 2023 |
-| [Java Programming: Solving Problems with Software](https://www.coursera.org/account/accomplishments/certificate/YTSYLP6PDQWH) | Duke University (Coursera) | 2021 |
-| [Object-Oriented Data Structures in C++](https://www.coursera.org/account/accomplishments/certificate/TZ3C6SJYXXE9) | University of Illinois (Coursera) | 2021 |
-| [Ordered Data Structures](https://www.coursera.org/account/accomplishments/certificate/JJN828UB2UAT) | University of Illinois (Coursera) | 2021 |
-| [Machine Learning Foundations: A Case Study Approach](https://www.coursera.org/account/accomplishments/certificate/2RZPD72H8SXZ) | University of Washington (Coursera) | 2019 |
+- [Agentic AI with LangChain and LangGraph](https://coursera.org/share/1c87a78ca14b4a09854bc40fdc68ddfb), IBM (Coursera), 2025
+- [Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI](https://coursera.org/share/671aa004d6edaa7c627bf627231e5daa), IBM (Coursera), 2025
+- [Mastering AI Agents for Databases](https://coursera.org/share/8636dbee099b3fe798d2ca12af5e76ad), Packt (Coursera), 2025
+- [HTML, CSS, and Javascript for Web Developers](https://coursera.org/share/32e37cef56e8af1eb0e4cb471670cf21), Johns Hopkins University (Coursera), 2025
+- [Neural Networks and Deep Learning](https://www.coursera.org/account/accomplishments/certificate/M5GJ72Q23NKQ), DeepLearning.AI (Coursera), 2023
+- [Python and Pandas for Data Engineering](https://www.coursera.org/account/accomplishments/certificate/8L9WY3WUDFKZ), Duke University (Coursera), 2023
+- [Java Programming: Solving Problems with Software](https://www.coursera.org/account/accomplishments/certificate/YTSYLP6PDQWH), Duke University (Coursera), 2021
+- [Object-Oriented Data Structures in C++](https://www.coursera.org/account/accomplishments/certificate/TZ3C6SJYXXE9), University of Illinois (Coursera), 2021
+- [Ordered Data Structures](https://www.coursera.org/account/accomplishments/certificate/JJN828UB2UAT), University of Illinois (Coursera), 2021
+- [Machine Learning Foundations: A Case Study Approach](https://www.coursera.org/account/accomplishments/certificate/2RZPD72H8SXZ), University of Washington (Coursera), 2019
+
 
 <p align="center"><sub>© Akila Hemal · <a href="https://hsmakila.github.io">hsmakila.github.io</a></sub></p>
