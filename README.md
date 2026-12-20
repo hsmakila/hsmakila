@@ -11,11 +11,18 @@
   <a href="mailto:hsmakila@gmail.com"><img src="https://img.shields.io/badge/Email-hsmakila%40gmail.com-00d4ff?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-## Summary
+## 👋 Hey, I'm Akila
 
-Senior Software Engineer and AI engineering leader with **8+ years of experience** spanning **electronics, software engineering and VLSI automation**. Progressed from Application Engineer to **Senior Staff (L4)** at Synopsys by delivering high-impact solutions and bringing modern technologies into engineering workflows.
+I spent almost nine years at Synopsys, deep in chip-design tooling: Low Power, UPF, RDC and static verification, and automating anything that made engineers wait. Then I started pointing LLMs at those problems, and two of the GenAI tools I built ended up in the daily workflow of **500+ engineers**.
 
-Now an **AI Engineer, Senior Tech Lead at Rootcode**, architecting **agentic AI systems**, AI-powered products and scalable automation workflows. Strong foundation in VLSI combined with deep expertise in **software engineering, AI-driven automation and system architecture**, with solutions adopted by **500+ users**.
+These days I'm at **Rootcode**, building agentic AI full time: agents, RAG pipelines, and the unglamorous plumbing that makes them hold up in production.
+
+Outside work, I build small apps that scratch my own itches: Android and Flutter apps, a browser extension, the odd Arduino gadget.
+
+- 🔭 **Working on:** agentic AI systems at Rootcode
+- 🧠 **Into:** multi-agent design, RAG, LLM tooling
+- 💬 **Ask me about:** EDA and chip verification, or turning LLMs into tools people actually use
+- 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/hsmakila) or [hsmakila@gmail.com](mailto:hsmakila@gmail.com)
 
 ## Experience
 
